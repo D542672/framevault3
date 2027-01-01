@@ -1,0 +1,6 @@
+{
+  "name": "FrameVault",
+  "description": "Modular, database-free universal video website extraction engine and dark-themed content browser with independent Pornhub and XVideos adapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
